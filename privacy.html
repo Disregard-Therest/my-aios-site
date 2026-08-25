@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIOS — privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="meta">Last updated: 25 August 2026</p>
+
+  <p>This policy describes how <strong>AIOS</strong> handles data. AIOS is a personal,
+  single-user application operated by Evgenii Novikov
+  (<a href="mailto:evgenii.novikov.global@gmail.com">evgenii.novikov.global@gmail.com</a>).
+  It is not distributed to other people and is not offered as a service.</p>
+
+  <h2>What the application accesses</h2>
+  <p>With the account holder's explicit consent, AIOS uses the Google Workspace APIs to read and
+  write data in that same person's Google account. The scopes it requests are:</p>
+  <ul>
+    <li><code>drive</code> — read and write the user's own files in Google Drive</li>
+    <li><code>spreadsheets</code>, <code>documents</code>, <code>presentations</code> — read and edit the user's own Sheets, Docs and Slides</li>
+    <li><code>gmail.modify</code> — read, compose and organise mail in the user's own mailbox</li>
+    <li><code>calendar</code> — read and manage the user's own calendar events</li>
+    <li><code>tasks</code> — read and manage the user's own task lists</li>
+    <li><code>cloud-platform</code>, <code>pubsub</code> — operate the user's own Google Cloud project that hosts this application</li>
+    <li><code>openid</code>, <code>email</code>, <code>profile</code> — identify which account is signed in</li>
+  </ul>
+
+  <h2>How data is stored</h2>
+  <p>AIOS runs locally on the owner's personal computer. Data retrieved from Google is processed
+  on that machine and stored in local files on it. OAuth credentials are kept in the operating
+  system keyring in encrypted form.</p>
+
+  <h2>What is not done with the data</h2>
+  <ul>
+    <li>Data is not sold, rented or transferred to third parties.</li>
+    <li>Data is not used for advertising, profiling or analytics.</li>
+    <li>Data is not used to train machine learning models.</li>
+    <li>No data from other people's Google accounts is accessed — the application authorises one account only.</li>
+  </ul>
+  <p>Google user data is used solely to perform the actions the account holder asks the
+  application to perform, in line with the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+  User Data Policy</a>, including its Limited Use requirements.</p>
+
+  <h2>Third-party processing</h2>
+  <p>To carry out an instruction, the application may pass the specific text it is working on to
+  the language-model provider it uses (Anthropic). Only the content needed for that request is
+  sent; it is not used to train models. No other external services receive Google user data.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>Locally stored copies are kept only as long as they are useful to the owner and can be
+  deleted at any time by deleting the local files. Access can be withdrawn at any time from
+  <a href="https://myaccount.google.com/permissions">Google Account permissions</a>, which
+  immediately invalidates the application's tokens.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy:
+  <a href="mailto:evgenii.novikov.global@gmail.com">evgenii.novikov.global@gmail.com</a>.</p>
+</main>
+</body>
+</html>
